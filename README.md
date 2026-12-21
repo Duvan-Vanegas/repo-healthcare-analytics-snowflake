@@ -112,6 +112,30 @@ Verify that you can:
 - Commit and push changes.
 - Pull the latest changes from GitHub.
 
+### 4. Virtual Warehouse Setup
+
+The project uses a dedicated Snowflake virtual warehouse
+for development and data transformation workloads.
+
+| Property | Value |
+| --- | --- |
+| Warehouse name | WH_HEALTHCARE_DEV |
+| Warehouse type | STANDARD |
+| Warehouse size | XSMALL |
+| Auto suspend | 60 seconds |
+| Auto resume | Enabled |
+| Environment | Development |
+
+Execute the following script in Snowflake:
+
+[01_create_warehouse.sql](sql/setup/01_create_warehouse.sql)
+
+Validate the warehouse configuration:
+
+```sql
+SHOW WAREHOUSES LIKE 'WH_HEALTHCARE_DEV';
+```
+
 ## Security
 
 - Never commit credentials or access tokens.
@@ -124,8 +148,8 @@ Verify that you can:
 - [x] Initialize GitHub repository.
 - [x] Configure Snowflake development account.
 - [x] Integrate GitHub with Snowflake.
-- [ ] Validate Git synchronization.
-- [ ] Configure virtual warehouses.
+- [x] Validate Git synchronization.
+- [x] Configure virtual warehouses.
 - [ ] Configure databases and schemas.
 - [ ] Generate synthetic healthcare data.
 - [ ] Implement data ingestion.
