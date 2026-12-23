@@ -16,13 +16,13 @@ CREATE SCHEMA IF NOT EXISTS STAGING
     COMMENT = 'Cleaned and standardized data';
 
 CREATE SCHEMA IF NOT EXISTS INTERMEDIATE
-    COMMENT = 'Reusable business transformations'
+    COMMENT = 'Reusable business transformations';
 
-CREATE SCEHAM IF NOT EXISTS MARTS
-    COMMENT = 'Business-ready analytical models'
+CREATE SCHEMA IF NOT EXISTS MARTS
+    COMMENT = 'Business-ready analytical models';
 
 CREATE SCHEMA IF NOT EXISTS AUDIT
-    COMMENT = 'Execution monitoring and auditing'
+    COMMENT = 'Execution monitoring and auditing';
 
 CREATE SCHEMA IF NOT EXISTS CONTROL
     COMMENT = 'Processing metadata and configuration';
