@@ -1,0 +1,29 @@
+[
+    {
+        "patient_id": 4,
+        "name": "David Wilson",
+        "appointments": [
+            {
+                "appointment_id": 101,
+                "date": "2026-12-20",
+                "specialty": "Cardiology"
+            },
+            {
+                "appointment_id": 102,
+                "date": "2026-12-22",
+                "specialty": "General Medicine"
+            }
+        ]
+    },
+    {
+        "patient_id": 5,
+        "name": "Sarah Taylor",
+        "appointments": [
+            {
+                "appointment_id": 103,
+                "date": "2026-12-23",
+                "specialty": "Neurology"
+            }
+        ]
+    }
+]
